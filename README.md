@@ -13,7 +13,7 @@ SportsBar processes raw sales data through the Medallion Architecture and shares
 
 ## 🏗️ Architecture
 
-![Project Architecture]![Uploading project_architecture.png…]()
+![Project Architecture]!project_architecture.png
 
 
 ---
@@ -48,12 +48,6 @@ Amazon S3 (Raw Data)
         │
         ▼
  Gold Layer (SportsBar)
-        │
-        ▼
- Parent Gold Analytics (Atlikon)
-        │
-        ▼
- Dashboards & Genie
 ```
 
 ---
@@ -71,16 +65,27 @@ Amazon S3 (Raw Data)
 
 ---
 
-## 📂 Repository Structure
+# 📂 Repository Structure
 
-```
-📦 SportsBar-Data-Engineering
-├── notebooks/
-├── sql/
-├── screenshots/
-├── sample_data/
-├── project_architecture.png
-└── README.md
+```text
+📦 Consolidated-Pipeline
+│
+├── 📁 1_setup
+│   ├── 📄 setup_.ipynb
+│   ├── 📄 utilities.ipynb
+│   └── 📄 dim_date_table_creation.ipynb
+│
+├── 📁 2_dim_folder
+│   ├── 📄 customer_data_processing.ipynb
+│   ├── 📄 2_products_data_processing.ipynb
+│   └── 📄 3_pricing_data_processing.ipynb
+│
+├── 📁 3_fact_data_processing
+│   ├── 📄 1_full_load.ipynb
+│   └── 📄 2_incremental_load_fact.ipynb
+│
+├── 📄 project_architecture.png
+└── 📄 README.md
 ```
 
 ---
